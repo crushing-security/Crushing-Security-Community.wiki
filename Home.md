@@ -15,3 +15,29 @@ This Wiki provides a comprehensive guide to cybersecurity resources, tools, even
   - [Research & Whitepapers](#research--whitepapers)
   - [Threat Intelligence](#threat-intelligence)
 - [Scripts](#scripts)
+
+# Events
+
+In this section, we list and describe various cybersecurity events, from conferences to webinars, that are essential for professionals and enthusiasts alike.
+
+TODO - List Events
+
+For more detailed discussions or to suggest an event, please refer to our [discussion forum](https://community.crushingsecurity.com/c/community-center/feedback-suggestions/51).
+
+# Resources
+
+Explore a variety of cybersecurity resources.
+
+## Cheatsheets & Quick References
+
+[Link or describe the content]
+
+## Courses, Practical Security Challenges & CTFs
+
+[Link or describe the content]
+
+... [continue with other subsections]
+
+# Scripts
+
+This section provides various.
