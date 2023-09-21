@@ -30,7 +30,7 @@ Explore a variety of cybersecurity resources.
 
 ## Cheatsheets & Quick References
 
-[Link or describe the content]
+- [Podcasts](https://github.com/crushing-security/Crushing-Security-Community/blob/main/Resources/General_Resources/podcasts.md)
 
 ## Courses, Practical Security Challenges & CTFs
 
