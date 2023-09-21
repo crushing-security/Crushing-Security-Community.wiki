@@ -1,6 +1,6 @@
-# Welcome to [Your Repository Name] Wiki!
+# Welcome to Crushing Security's Wiki!
 
-This Wiki provides a comprehensive guide to [brief description of your repository's purpose]. Navigate through the sections below to explore more.
+This Wiki provides a comprehensive guide to cybersecurity resources, tools, events, and best practices. Navigate through the sections below to explore more.
 
 ## Table of Contents
 
@@ -9,9 +9,9 @@ This Wiki provides a comprehensive guide to [brief description of your repositor
 - [Resources](#resources)
   - [Cheatsheets & Quick References](#cheatsheets--quick-references)
   - [Courses, Practical Security Challenges & CTFs](#courses-practical-security-challenges--ctfs)
-  - [Cybersecurity Summits & Conferences](#cheatsheets--quick-references)
-  - [General Resources](#cheatsheets--quick-references)
-  - [How-tos & Walkthroughs](#cheatsheets--quick-references)
-  - [Research & Whitepapers](#cheatsheets--quick-references)
-  - [Threat Intelligence](#cheatsheets--quick-references)
+  - [Cybersecurity Summits & Conferences](#cybersecurity-summits--conferences)
+  - [General Resources](#general-resources)
+  - [How-tos & Walkthroughs](#how-tos--walkthroughs)
+  - [Research & Whitepapers](#research--whitepapers)
+  - [Threat Intelligence](#threat-intelligence)
 - [Scripts](#scripts)
